@@ -7,3 +7,5 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 ## Índice de navegación
 
 [Explicación del proyecto](/proyecto.md)
+[Proyecto del proyecto](/proyectodelproyecto.md)
+[anteproyecto](/anteproyecto.md)
