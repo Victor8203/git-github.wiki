@@ -8,4 +8,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Explicación del proyecto](/proyecto.md)
 [Proyecto del proyecto](/proyectodelproyecto.md)
-[anteproyecto](/anteproyecto.md)
+[Anteproyecto](/Anteproyecto.md)
